@@ -1,0 +1,30 @@
+<html>
+	<head>
+		<script>
+			var ts=0;
+			var cs=0;
+			function hesap()
+				{
+					var s=parseInt(document.f.s.value);
+						if(s % 2==0) 
+							{cs++; }
+							else
+							{ts++;}
+								document.f.s.value=null;
+								document.f.tek.value=ts;
+								document.f.cift.value=cs;
+				}
+		</script>
+	</head>
+	<body>
+	<center>	
+	<form method="POST" name="f">
+		Sayı Gir <input type="text" name="s" maxlength="20" size="20"><br>
+		Tek Sayı Adeti <input type="text" name="tek" maxlength="20" size="20"><br>
+		Çift Sayı Adeti <input type="text" name="cift" maxlength="20" size="20"><br>			
+			<input type="button" onclick="hesap()" value="Hesapla">
+			<a href="ödev.html" target="_self" style="display: inline-block; padding: 10px 20px; background-color: #007BFF; color: white; text-decoration: none; border-radius: 5px;">Ana Sayfaya Dön</a>
+
+		</form>
+	</body>
+</html>	

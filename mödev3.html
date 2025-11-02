@@ -1,0 +1,69 @@
+<html>
+    <head>
+        <script>
+            var sayac_1 = 0; 
+            var sayac_2 = 0;
+            var bir = [];
+            var iki = [];
+            var genelKonusma = []; // Genel konuşmayı tutacak dizi
+            var i = 0;
+
+            function yaz_1() {
+                bir[sayac_1] = document.form.bir.value;
+                genelKonusma.push({ kisi: 1, mesaj: bir[sayac_1] }); // Genel konuşmaya ekleme
+                document.form.iki.value = bir[sayac_1];
+                document.form.bir.value = "";
+                sayac_1++;
+                document.form.sayac_1.value = sayac_1;
+            }
+
+            function yaz_2() {
+                iki[sayac_2] = document.form.iki.value;
+                genelKonusma.push({ kisi: 2, mesaj: iki[sayac_2] }); // Genel konuşmaya ekleme
+                document.form.bir.value = iki[sayac_2];
+                document.form.iki.value = "";
+                sayac_2++;
+                document.form.sayac_2.value = sayac_2;
+            }
+            
+            function listele() {
+                document.write("<table border=1 align=center cellspacing=10>");
+                document.write("<tr bgcolor=yellow><td>1. Kişi</td><td>Genel Konuşma</td><td>2. Kişi</td></tr>");
+                
+                // 1. Kişi konuşmaları
+                document.write("<tr><td>");
+                for (i = 0; i < sayac_1; i++) { 
+                    document.write((i + 1) + "---->" + bir[i] + "<br>");
+                }
+                document.write("</td>");
+                
+                // Genel Konuşma
+                document.write("<td>");
+                for (i = 0; i < genelKonusma.length; i++) {
+                    document.write("Kişi " + genelKonusma[i].kisi + ": " + genelKonusma[i].mesaj + "<br>");
+                }
+                document.write("</td>");
+                
+                // 2. Kişi konuşmaları
+                document.write("<td>");
+                for (i = 0; i < sayac_2; i++) {
+                    document.write((i + 1) + "---->" + iki[i] + "<br>");
+                }
+                document.write("</td></tr></table>");
+            }
+        </script>
+    </head>
+    <body>
+        <center>
+            <form method="POST" name="form">
+                1. Kişi<input type="text" name="bir" maxlength="20" size="20">
+                <input type="button" onclick="yaz_1()" value="1. Kişi">
+                Sayaç<input type="text" name="sayac_1" maxlength="20" size="20"><br>
+                2. Kişi<input type="text" name="iki" maxlength="20" size="20">
+                <input type="button" onclick="yaz_2()" value="2. Kişi">
+                Sayaç<input type="text" name="sayac_2" maxlength="20" size="20"><br>
+                <input type="button" onclick="listele()" value="Listele">
+            </form>
+        </center>
+    </body>
+</html>

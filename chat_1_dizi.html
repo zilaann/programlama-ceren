@@ -1,0 +1,50 @@
+<html>
+<head>
+	<script>
+	s_1=0;bir=new Array();
+	s_2=0;iki=new Array();
+	function yaz_1()
+	{
+	document.frm.iki.value=document.frm.bir.value;
+	bir[s_1]=document.frm.bir.value;
+	document.frm.bir.value=null;
+	s_1++;
+	document.frm.bir_s.value=s_1;
+	}
+	function yaz_2()
+	{
+	document.frm.bir.value=document.frm.iki.value;
+	iki[s_2]=document.frm.iki.value;
+	document.frm.iki.value=null;
+	s_2++;
+	document.frm.iki_s.value=s_2;
+	}
+	function listele()
+	{
+	document.write("Ahmet'in yazdıkları<br>");
+	for(i=0;i<s_1;i++)
+	document.write(bir[i]+"<br>");
+	document.write("<br>");
+	document.write("Ayşe'nin yazdıkları<br>");
+	for(i=0;i<s_2;i++)
+	document.write(iki[i]+"<br>");
+	}
+	</script>
+	
+<body>
+<form name="frm">
+
+Ahmet<input type="text" name="bir">
+<input type="button" value="Tıkla" onclick="yaz_1()">
+Adet<input type="text" name="bir_s">
+
+<br>
+Ayşe<input type="text" name="iki">
+<input type="button" value="Tıkla" onclick="yaz_2()">
+Adet<input type="text" name="iki_s"><br>
+<input type="button" value="Listele" onclick="listele()">
+
+</form>
+</body>
+
+</html>

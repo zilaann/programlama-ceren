@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASCII Harf Dönüştürücü</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        input {
+            padding: 10px;
+            font-size: 16px;
+            text-align: center;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>ASCII Harf Dönüştürücü</h1>
+    <p>Bir kelime girin ve büyük/küçük harfe dönüştürün.</p>
+    <input type="text" id="inputChar" placeholder="Bir kelime girin">
+    <br>
+    <button>Dönüştür</button>
+    <p id="result"></p>
+
+    <script>
+        document.querySelector("button").onclick = function() {
+            let input = document.getElementById("inputChar").value;
+            let result = "";
+
+            for (let i = 0; i < input.length; i++) 
+			{
+                let ascii = input.charCodeAt(i);
+
+                if (ascii >= 97 && ascii <= 122) {
+                    // Küçük harfi büyük harfe çevir (ASCII - 32)
+                    result += String.fromCharCode(ascii - 32);
+                } else if (ascii >= 65 && ascii <= 90) {
+                    // Büyük harfi küçük harfe çevir (ASCII + 32)
+                    result += String.fromCharCode(ascii + 32);
+                } else {
+                    // Harf değilse olduğu gibi ekle
+                    result += input[i];
+                }
+            }
+
+            document.getElementById("result").innerText = "Dönüştürülen Metin: " + result;
+        };
+    </script>
+</body>
+</html>

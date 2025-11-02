@@ -1,0 +1,34 @@
+<html>
+	<head>
+		<script type="text/javascript">
+			function islem(isaret)
+			{
+				var s1=parseInt(document.f.s1.value);
+				var s2=parseInt(document.f.s2.value);
+					switch(isaret)
+					{
+						case '+':document.f.sonuc.value=s1+s2;break;
+						case '-':document.f.sonuc.value=s1-s2;break;
+						case '*':document.f.sonuc.value=s1*s2;break;
+						case '/':document.f.sonuc.value=s1/s2;break;					
+					}
+			}
+		</script>
+	</head>
+	<body>
+	<center><br>
+	<form method="POST" name="f">
+		1.Sayı <input type="text" name="s1"><br>
+		2.Sayı <input type="text" name="s2"><br>
+		Sonuc <input type="text" name="sonuc"><br>
+			<input type="button" onclick="islem('+')" value="+">
+			<input type="button" onclick="islem('-')" value="-">
+			<input type="button" onclick="islem('*')" value="*">
+			<input type="button" onclick="islem('/')" value="/">
+			<a href="ödev.html" target="_self" style="display: inline-block; padding: 10px 20px; background-color: #007BFF; color: white; text-decoration: none; border-radius: 5px;">Ana Sayfaya Dön</a>
+
+	</form>
+	</center>
+	</body>
+</html>
+								

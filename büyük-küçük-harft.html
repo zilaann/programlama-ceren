@@ -1,0 +1,66 @@
+<html>
+<head>
+    <script>
+        function harf() {
+            var input = document.forms["f"].ad.value;  
+			
+            for (i = 0; i < input.length; i++) {  
+                let ascii = input.charCodeAt(i);  
+                
+                if (ascii >= 97 && ascii <= 122) 
+				{
+                    b += String.fromCharCode(ascii - 32);  
+                } else if (ascii >= 65 && ascii <= 90) 
+				{
+                    b += String.fromCharCode(ascii + 32);  
+                } else 
+				{
+                    b += input[i];  
+                }
+            }
+            
+            document.getElementById("sonuc").innerText = "Dönüştürülen Metin: " + b;  
+        }
+    </script>
+</head>
+<body>
+    <form name="f">
+        Ad <input type="text" name="ad" maxlength="20" size="20"><br>
+        Çevir <input type="button" onclick="harf()" value="Metni çevir">
+    </form>
+    <p id="sonuc"></p>  
+</body>
+</html>
+
+
+<!--<html>
+	<head>
+		<script>
+			function harf() 
+			{
+				var metin =  new Array();
+				var b = new Array();
+				
+				for(i=0;i<=metin.length;i++)
+					{
+					let	ascii = input.charCodeAt(i);
+						if  (ascii >= 97 && ascii <= 122) 
+						{b += String.fromCharCode(ascii - 32);}
+						else if (ascii >= 65 && ascii <= 90) 
+						{b += String.fromCharCode(ascii + 32);} 
+						else 
+						{b += input[i]; }
+					
+					}
+			        document.getElementById("harf()").innerText = "Dönüştürülen Metin: " + b;
+
+			
+			}
+		</script>
+	<head>
+	<body>
+	<form name="f">
+		Ad <input type="text" name="ad" maxlength="20" size="20"><br>
+		Çevir <input type="button" onclick="harf()" value="Metni çevir">
+	</body>
+</html>  -->

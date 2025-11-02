@@ -1,0 +1,30 @@
+<html>
+<head>	<script>
+		function islem(s,a,b)
+		{
+		alert("1. sayı  ..:"+a+"\n 2. sayı ..:"+b);
+		switch (s)
+		{
+				case '+':s=a+b;break;
+				case '*':s=a*b;break;
+				case '/':s=a/b;break;
+				case '-':s=a-b;break;
+		}
+		document.frm.sonuc.value=s;
+		}
+	</script>
+</head>
+<body><center>
+<form method="POST" name="frm">
+Sonuc<input type="text" name="sonuc" maxlength="20" size="20"><br>
+<input type="button" onclick="islem('+',2,4)" value="Toplama">
+<input type="button" onclick="islem('*',3,4)" value="Çarpma">
+<input type="button" onclick="islem('/',3,6)" value="Bölme">
+<input type="button" onclick="islem('-',8,2)" value="Çıkarma">
+</form></body></html>
+
+
+
+
+
+

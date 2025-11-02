@@ -1,0 +1,26 @@
+<html>
+<body>
+    <button onclick="f(10)">Gönder</button>
+    <table border="1" id="myTable"></table>
+
+    <script>
+        function f(adet) {
+            let table = document.getElementById("myTable");
+            let row = table.insertRow();
+
+            // Soldan sağa artan resimler
+            for (let i = 1; i <= adet; i++) {
+                let cell = row.insertCell();
+                cell.innerHTML = "<img src='bar2.png'>";
+            }
+
+            // Sağdan sola azalan resimler
+            for (let i = adet - 1; i >= 1; i--) {
+                let cell = row.insertCell();
+                cell.innerHTML = "<img src='bar2.png'>";
+                cell.style.textAlign = "right";
+            }
+        }
+    </script>
+</body>
+</html>

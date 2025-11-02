@@ -1,0 +1,36 @@
+<html> 
+<head> 
+<script> 
+function grf(satır,adet,sekil,renk)
+	{
+for(i=1;i<=adet;i++)
+document.write("<font style='position:absolute;top:"+satır+";left:"+i+";' color="+renk+">"+sekil+"<br></font>");
+}
+
+function dizi()
+{
+var ort =  new Array();var ad=  new Array();var k=0;var t=0;var g_ort=0;
+document.write("<table border=0><tr>");
+
+for(k=0;k<=4;k++)
+{
+ad[k]=prompt("Adı gir","......");
+ort[k]=parseInt(prompt("Ortalamayı gir","......"));
+}
+for(k=0;k<=4;k++)
+{
+sol=(k+1)*75;
+document.write("<td valign=bottom align=center> <img style='position:absolute;top:"+(300-ort[k])+";left:"+sol+";' src='nokta.png' width='25' height=25><br><font  style='position:absolute;top:"+(2-ort[k])+";left:"+sol+";'>"+ad[k]+"</font></td>");		
+}
+grf(300,sol+50,'-','blue');
+}		
+</script></head> 
+<body> 
+<form> <input type="button" value="Sayıları gir" onclick="dizi()"></form>
+</body> 
+</html>
+
+
+
+
+

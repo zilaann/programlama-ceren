@@ -1,0 +1,33 @@
+<html>
+	<head>
+		<script>
+		function sınav()
+		{
+			var ad = new Array() ;	var x = 0;
+			var maas = new Array ();
+			var maas_z = new Array ();
+			
+			for(i=0;i<=4;i++)
+			{
+				ad[i]=prompt("Ad Gir");
+				maas[i]=parseInt(prompt("Maaş Gir"));
+				maas_z[i]=parseInt(prompt("Zam Gir"));
+			}
+			document.write("<table border=0 cellpadding=10 cellspacing=20><tr>");
+			for(i=0;i<=4;i++)
+			{
+				document.write("<td align='center' valign='bottom'>");
+				document.write("<img src='bar.png' width=75 height="+maas[i]+">");
+				yeni=maas[i]*((maas_z[i]/100)+1)
+				document.write("&nbsp<img src='bar2.png' width=75 height="+yeni+"><br>");
+				document.write(ad[i]+"</td>");
+			}
+		}	
+		</script>
+	</head>
+	<body>
+		<form>
+		<input type="button" value="Bilgileri Gir" onclick="sınav()">
+		</form>
+	</body>
+</html>

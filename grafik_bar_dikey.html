@@ -1,0 +1,21 @@
+<html> 
+<head> 
+<script> 
+function dizi()
+{
+
+var ad= new Array();var ort= new Array();
+document.write("<table border=0 celpadding=40 cellspacing=10><tr>");
+	for(i=0;i<=4;i++)
+	{
+	ad[i]=prompt("Adını giriniz...");
+	ort[i]=prompt("Ortalama giriniz...");
+	} 
+	for(i=0;i<=4;i++)
+	document.write("<td valign=bottom align=center>"+ort[i]+"<br><img src='agac.png' width=100 height="+ort[i]+"><br>"+ad[i]+"</td>");
+}  
+</script></head>   
+<body bgcolor=black> 
+<form> 
+<input type="button" value="Giriş yap" onclick="dizi()"></form>
+</body> </html>

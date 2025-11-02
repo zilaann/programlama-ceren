@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <script>
+            function dizi()
+            {
+                var ort= new Array() ; var x =0; var tpl =0; var g_ort=0;
+					for (k=0;k<=4;k++)
+					{
+						ort[k]=parseInt(prompt("sayı gir","....."));
+						tpl=tpl+ort[k];
+					}
+					g_ort=tpl/k;
+					document.write("Genel Toplam"+tpl+"<br>")
+					document.write("Genel Ortalama"+g_ort+"<br>")
+					document.write("<table border='1' cellpadding='10' cellspacing='5'>");
+					for(k=0;k<=4;k++)
+					if (ort[k]>=g_ort) document.write("<tr bgcolor=green><td>"+ort[k]+"</td></tr>")
+						else
+							document.write("<tr><td>"+ort[k]+"</td></tr>")
+        }
+        </script>
+    </head>
+    <body>
+        <form>
+			<a href="ödev.html" target="_self" style="display: inline-block; padding: 10px 20px; background-color: #007BFF; color: white; text-decoration: none; border-radius: 5px;">Ana Sayfaya Dön</a>
+			<input type="button" onclick="dizi()" value="sırala"> 
+        </form>
+    </body>
+</html>

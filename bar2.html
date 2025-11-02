@@ -1,0 +1,30 @@
+<html>
+	<head>
+		<script language="JavaScript">
+		function dizi()
+			{
+				var ort= new Array();
+				var ad= new Array();
+				var x=0;
+				
+				for (k=0;k<=4;k++)
+				{
+				ad[k]=prompt("Ad Gir",".....");
+				ort[k]=prompt("Sayı Gir",".....");
+				}
+				document.write("<table border=0>");
+					for(k=0;k<=4;k++)
+					{
+					document.write("<tr><td align='left' valign='bottom'>");
+					document.write(ad[k]+"<img align=center src='bar.png' width="+ort[k]+"height=75>");
+					document.write(ort[k]+"</td></tr>")
+					}
+			}
+		
+		</script>
+	</head>
+	<body>
+			<form>
+			<input type="button" value="sayıları gir" onclick="dizi()">			
+			</form>
+	<body>

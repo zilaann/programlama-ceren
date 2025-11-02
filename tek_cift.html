@@ -1,0 +1,22 @@
+<html>
+<head>
+	<script>
+		function topla()
+		{
+		a=parseInt(document.frm.s_1.value);
+		b=parseInt(document.frm.s_2.value);
+		
+		document.frm.sonuc.value=a+b;
+		document.frm.ort.value=(a+b)/2;
+		
+		}
+	</script>
+</head>
+<body><center>
+<form method="POST" name="frm">
+1. Sayıyı gir <input type="number" name="s_1" maxlength="20" size="10">
+2. Sayıyı gir <input type="number" name="s_2" maxlength="20" size="20"><br>
+Toplam<input type="text" name="sonuc" maxlength="20" size="20"><br>
+Ortalama<input type="text" name="ort" maxlength="20" size="20"><br>
+<input type="button" onclick="topla()" value="toplama">
+</form></body></html>

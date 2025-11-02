@@ -1,0 +1,40 @@
+<xmp>
+<html>
+<head>
+	<script>
+	s_1=0;
+	s_2=0;
+	function yaz_1()
+	{
+	document.frm.iki.value=document.frm.bir.value;
+	document.frm.bir.value=null;
+	s_1++;
+	document.frm.bir_s.value=s_1;
+	}
+	function yaz_2()
+	{
+	document.frm.bir.value=document.frm.iki.value;
+	document.frm.iki.value=null;
+	s_2++;
+	document.frm.iki_s.value=s_2;
+	}
+	</script>
+	
+<body>
+<form name="frm">
+Ahmet<input type="text" name="bir">
+<input type="button" value="Tıkla" onclick="yaz_1()">
+Adet<input type="text" name="bir_s">
+
+<br>
+Ayşe<input type="text" name="iki">
+<input type="button" value="Tıkla" onclick="yaz_2()">
+Adet<input type="text" name="iki_s">
+</form>
+</body>
+</html>
+</xmp>
+<a href="proje.html">Ana Sayfa</a>
+<a href="chat_1_.html">Çalıştır</a>
+
+	

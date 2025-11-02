@@ -1,0 +1,27 @@
+<html>
+<head>
+		<script>
+		function hesapla()
+		{
+			var v = parseInt(document.f.v.value);
+			var f = parseInt(document.f.f.value);
+			var ort = (v*0.4+f*0.6);
+			document.write("<table align=center><tr align=center valign=bottom>");
+			document.write("<td> vize "+v+"<br><img src='bar.png' width=50 height="+v+">");
+			document.write("<td> final "+f+"<br><img src='bar.png' width=50 height="+f+">");
+			document.write("<td> ort "+ort+"<br><img src='bar.png' width=50 height="+ort+">");
+			document.write("</tr></table>");"<br>"
+		}
+		</script>
+	</head>
+	<body>
+		<Form name="f" >
+		Ad <input type="text" name="ad" maxlength="20" size="20"><br>
+		Vize notu <input type="text" name="v"><br>
+		Final notu <input type="text" name="f"><br>
+			<input type="button" onclick="hesapla()" value="hesapla"><br>
+			<a href="ödev.html" target="_self" style="display: inline-block; padding: 10px 20px; background-color: #007BFF; color: white; text-decoration: none; border-radius: 5px;">Ana Sayfaya Dön</a>
+			
+		</Form>
+	</body>
+</html>	

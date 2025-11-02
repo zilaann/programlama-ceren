@@ -1,0 +1,27 @@
+<html>
+	<head>
+		<script>
+		function hesapla()
+		{
+			var v = parseInt(document.f.v.value);
+			var f = parseInt(document.f.f.value);
+			var ort = (v*0.4+f*0.6);
+			document.f.sonuc.value=ort;
+			if(ort>=70) document.f.durum.value="Geçti";
+				else
+					document.f.durum.value="Kaldı"
+		}
+		</script>
+	</head>
+	<body>
+		<Form name="f" >
+		vize notu <input type="text" name="v"><br>
+		final notu <input type="text" name="f"><br>
+			<input type="button" onclick="hesapla()" value="hesapla"><br>
+		sonuc <input type="text" name="sonuc"><br>
+		durum <input type="text" name="durum">		
+		<a href="ödev.html" target="_self" style="display: inline-block; padding: 10px 20px; background-color: #007BFF; color: white; text-decoration: none; border-radius: 5px;">Ana Sayfaya Dön</a>
+
+		</Form>
+	</body>
+</html>	

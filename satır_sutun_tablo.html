@@ -1,0 +1,27 @@
+<html>
+<head>		<script>
+	
+		
+	function yaz()
+	{
+	
+	
+	tr=document.form.sat.value;	td=document.form.sut.value;
+	document.write("<table width=100% height=100%  border='1' cellpading=10 	cellspacing='40'>");
+		for(i=1;i<=tr;i++)
+		{
+		document.write("<tr>");
+			for(j=1;j<=td;j++)
+			{
+			document.write("<td bgcolor=white align=center>"+i+"-"+j+"</td>");
+		} } }
+	</script>
+</head>  
+<body>   
+<form method="POST" name="form">
+Satýr sayýsýný giriniz<input type="text" name="sat" maxlength="20" size=20>
+Sütun sayýsýný giriniz<input type="text" name="sut" maxlength="20" size=20>
+<input type="button" onclick="yaz()" value="Gönder"><br>
+</form></body></html>
+         
+         

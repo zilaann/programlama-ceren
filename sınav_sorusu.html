@@ -1,0 +1,34 @@
+<!--1 dışardan girilen 10 kişiye ait ad ve maaş bilgisi var
+a tabloda listele
+b barların altında ad yazılı ve birinci bar maaş ikinci bar %30 fazla maaş almış hali. maaş ve zamlı hali farklı renkkli -->
+
+<html>
+	<head>
+		<script>
+			function sınav()
+			{
+			var ad = new Array() ;
+			var m = new Array ();
+
+			for(i=0;i<=9;i++)
+			{
+				ad[i]= prompt("Ad Gir");
+				m[i]= parseInt(prompt("Maaş Gir"));				
+			}
+			for(i=0;i<=9;i++)
+			{	yenı=m[i]*1.3;
+				document.write("<table><tr>")
+				document.write("<td align=center valign=bottom><img src='bar2.png' width=75 height="+m+">");
+				document.write("<img src='bar.png' width=75 height="+yenı+"<br>"+ad[i]+"</td>");
+			}
+			
+			
+			}
+		</script>
+	</head>
+	<body>
+	<Form name="f" >
+		<input type="button" value="Veri Gir" onclick="sınav()">
+	</form>
+	</body>
+</html>
